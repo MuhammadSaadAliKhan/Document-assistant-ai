@@ -1,0 +1,16 @@
+MAPLE TECH SUPPORT – QUICK REFERENCE Fictional TXT document for testing.
+
+Support hours: - Monday to Friday: 9:00 AM to 6:00 PM - Saturday: 10:00
+AM to 2:00 PM - Sunday: Closed
+
+Response targets: - Account access issue: within 4 business hours -
+Billing question: within 1 business day - General product question:
+within 2 business days
+
+Escalation: If a customer reports a suspected account takeover, assign
+the ticket to the Security queue. If the app is unavailable for more
+than 15 minutes, notify the on-call service lead.
+
+Warranty: The fictional MapleNote keyboard has a 12-month limited
+warranty from the purchase date. Proof of purchase is required for
+warranty review.
